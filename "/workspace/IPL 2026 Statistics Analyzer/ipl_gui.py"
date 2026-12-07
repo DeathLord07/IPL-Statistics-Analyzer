@@ -1,0 +1,11 @@
+        self.status.config(text="Ready")
+
+
+def main():
+    root = tk.Tk()
+    app = IPLGUI(root)
+    root.mainloop()
+
+
+if __name__ == "__main__":
+    main()

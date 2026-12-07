@@ -2,16 +2,16 @@
 
 **IPL 2025 and 2026 Statistics Analyzers** are complete, ready-to-submit Python projects for CBSE Class 12 **Informatics Practices (IP)** and **Computer Science (CS)** practical examinations. Built with **pandas**, **matplotlib**, and **seaborn**, these cricket statistics analyzers process real IPL data from both the 2025 and 2026 seasons to deliver batting, bowling, fielding, and team performance insights through interactive command-line interfaces and lightweight **tkinter GUIs**.
 
-If you are searching for an **IPL Python project**, **Class 12 IP project idea**, **CBSE CS practical project**, or a **cricket statistics analyzer using pandas**, this repository is designed for you.
+If you are searching for an **IPL Python project**, **Class 12 IP project idea**, **CBSE CS practical project**, or a **cricket statistics analyzer using pandas**, this organization is designed for you.
 
 ---
 
 ## 📁 Repository Structure
 
-| Directory | Version | Description |
-|-----------|---------|-------------|
-| `/IPL 2025 Statistics Analyzer/` | 2025 | Original Class 12 IP/CS project with IPL 2025 data |
-| `/IPL 2026 Statistics Analyzer/` | 2026 | Upgraded version with real IPL 2026 statistics and new features |
+| Directory | Version | Description | README Link |
+|-----------|---------|-------------|-------------|
+| `/IPL 2025 Statistics Analyzer/` | 2025 | Original Class 12 IP/CS project with IPL 2025 data | [README.md](/IPL-2025-Statistics-Analyzer/README.md) |
+| `/IPL 2026 Statistics Analyzer/` | 2026 | Upgraded version with real IPL 2026 statistics and new features | [README.md](/IPL-2026-Statistics-Analyzer/README.md) |
 
 ---
 
@@ -76,27 +76,14 @@ Both projects are ideal for students looking for a **Python cricket project**, *
 
 ---
 
-## 🚀 Key Features (2025 Version)
+## 🚀 Key Features
 
-| Feature | Description |
-|---------|-------------|
-| 📊 Tournament Summary | Champion, runner-up, Orange/Purple Cap, points table |
-| 🏏 Top Performers | Top batsmen, bowlers, fielders, and teams |
-| 📈 Data Visualization | Bar charts, scatter plots, pie charts |
-| 💾 CSV Export | (Basic export capabilities) |
-| 🔍 Player Search | Basic search functionality |
-| 🏟️ Team Filter | Team-wise player listing |
-| 📋 Dataset Info | Shape, columns, and data types |
-| 📄 Report Generation | Text report export |
-| 🖥️ CLI Interface | Command-line interface |
-| ✅ Input Validation | Robust menu handling |
-
-**2025 Version Features:**
+### IPL 2025 Version Features:
 - CLI menu with Tournament Summary, Top Performers, Visualizations, Compare Players, Generate Report
 - Core pandas DataFrame operations, matplotlib/seaborn charts
 - IPL 2025 dataset with Chennai Super Kings as champions
 
-**2026 Version Features:**
+### IPL 2026 Version Features:
 - All 2025 features PLUS:
   - New GUI with dialogs (Search Player, Filter by Team, Dataset Info, Min Matches Filter, Column Descriptions, Clear Screen)
   - Real IPL 2026 statistics
@@ -138,8 +125,6 @@ Both projects are ideal for students looking for a **Python cricket project**, *
 ---
 
 ## ⚙ Installation & Setup
-
-### Prerequisites
 
 Install the required Python libraries for **both versions**:
 

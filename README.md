@@ -86,7 +86,7 @@ python ipl_analyzer.py
 ## 📫 Contact
 
 - **GitHub:** [DeathLord07](https://github.com/DeathLord07)
-- **Repository:** [IPL-2025-Statistics-Analyzer](https://github.com/DeathLord07/IPL-Statistics-Analyzer)
+- **Repository:** [IPL-Statistics-Analyzer](https://github.com/DeathLord07/IPL-Statistics-Analyzer)
 
 ---
 

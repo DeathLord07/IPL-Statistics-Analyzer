@@ -1,25 +1,27 @@
-# IPL 2026 Statistics Analyzer — Class 12 Informatics Practices Project
+# ipl-statistics-analyzer - IPL 2026 Statistics Analyzer
 
-**IPL 2026 Statistics Analyzer** is a Python-based cricket data analysis project designed for CBSE Class 12 **Informatics Practices (IP)** practical examinations. Built with **pandas**, **matplotlib**, and **seaborn**, this project processes real IPL 2026 statistics to deliver batting, bowling, fielding, and team performance insights.
+**ipl-statistics-analyzer** is a Python-based cricket data analysis project designed for CBSE Class 12 **Informatics Practices (IP)** practical examinations. Built with **pandas**, **matplotlib**, and **seaborn**, this project processes real IPL 2026 statistics to deliver batting, bowling, fielding, and team performance insights.
 
 **Search Keywords:** IPL 2026 statistics analyzer, Class 12 IP project, CBSE practical, cricket data analysis, tkinter GUI, pandas project.
 
-**Also available:** IPL 2025 Statistics Analyzer — Original Class 12 IP/CS project with IPL 2025 data. [Read more](/IPL-2025-Statistics-Analyzer/README.md).
+**Repository:** ipl-statistics-analyzer
+
+**Also available:** [ipl-statistics-analyzer-2025](/ipl-statistics-analyzer-2025/README.md) - Original Class 12 IP/CS project with IPL 2025 data.
 
 ---
 
 ## 📁 Repository
 
-- **Location:** `/IPL 2026 Statistics Analyzer/`
+- **Location:** `ipl-statistics-analyzer-2026/`
 - **Upgraded version** with real IPL 2026 statistics and new tkinter GUI features
-- **Also available:** `/IPL 2025 Statistics Analyzer/` — Original Class 12 IP/CS project with IPL 2025 data
+- **Also available:** [ipl-statistics-analyzer-2025](/ipl-statistics-analyzer-2025/README.md) - Original Class 12 IP/CS project with IPL 2025 data
 
 ---
 
 ## 📁 Repository Structure
 
 ```
-ipl-2026-stats-analyzer/
+ipl-statistics-analyzer-2026/
 ├── ipl_analyzer.py              # Main CLI application (17 methods)
 ├── ipl_gui.py                   # Tkinter GUI wrapper
 ├── example_usage.py             # Example usage script
@@ -105,6 +107,6 @@ Expected CSV files in the project folder:
 
 <div align="center">
 
-**IPL 2026 Statistics Analyzer — Class 12 Informatics Practices Project**
+**ipl-statistics-analyzer - IPL 2026 Statistics Analyzer**
 
 </div>

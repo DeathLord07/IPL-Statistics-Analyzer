@@ -15,8 +15,8 @@ This repository contains two Class 12 CBSE Informatics Practices & Computer Scie
 
 | Directory | Version | Description |
 |-----------|---------|-------------|
-| `/IPL 2025 Statistics Analyzer/` | 2025 | Original Class 12 IP/CS project with IPL 2025 data |
-| `/IPL 2026 Statistics Analyzer/` | 2026 | Upgraded version with real IPL 2026 statistics and new tkinter GUI features |
+| `/ipl-statistics-analyzer-2025/` | 2025 | Original Class 12 IP/CS project with IPL 2025 data |
+| `/ipl-statistics-analyzer-2026/` | 2026 | Upgraded version with real IPL 2026 statistics and new tkinter GUI features |
 
 ---
 
@@ -24,8 +24,8 @@ This repository contains two Class 12 CBSE Informatics Practices & Computer Scie
 
 You can directly download the README.md for each version:
 
-- **IPL 2025 Statistics Analyzer README:** [/IPL-2025-Statistics-Analyzer/README.md](/IPL-2025-Statistics-Analyzer/README.md)
-- **IPL 2026 Statistics Analyzer README:** [/IPL-2026-Statistics-Analyzer/README.md](/IPL-2026-Statistics-Analyzer/README.md)
+- **IPL 2025 Statistics Analyzer README:** [/ipl-statistics-analyzer-2025/README.md](/ipl-statistics-analyzer-2025/README.md)
+- **IPL 2026 Statistics Analyzer README:** [/ipl-statistics-analyzer-2026/README.md](/ipl-statistics-analyzer-2026/README.md)
 
 ---
 
@@ -33,15 +33,15 @@ You can directly download the README.md for each version:
 
 ### 📁 IPL 2025 Statistics Analyzer
 **Original Class 12 project for IPL 2025 season.**
-- **Location:** `/IPL 2025 Statistics Analyzer/`
+- **Location:** `/ipl-statistics-analyzer-2025/`
 - **Key Features:** CLI-based analyzer, IPL 2025 datasets, core pandas operations
-- **Search:** `ip l 2025 statistics analyzer class 12 project file`
+- **Search:** `ipl 2025 statistics analyzer class 12 project file`
 
 ### 📁 IPL 2026 Statistics Analyzer
 **Upgraded version with real IPL 2026 statistics and new tkinter GUI features.**
-- **Location:** `/IPL 2026 Statistics Analyzer/`
+- **Location:** `/ipl-statistics-analyzer-2026/`
 - **Key Features:** tkinter GUI with dialogs, real IPL 2026 statistics, auto-saving charts as PNG, CSV export
-- **Search:** `ip l 2026 statistics analyzer tkinter gui project`
+- **Search:** `ipl 2026 statistics analyzer tkinter gui project`
 
 ---
 
@@ -49,14 +49,14 @@ You can directly download the README.md for each version:
 
 ### For IPL 2025:
 ```bash
-git clone https://github.com/DeathLord07/IPL-2025-Statistics-Analyzer.git
+git clone https://github.com/DeathLord07/IPL-Statistics-Analyzer.git
 cd IPL-2025-Statistics-Analyzer
 python ipl_analyzer.py
 ```
 
 ### For IPL 2026:
 ```bash
-git clone https://github.com/DeathLord07/IPL-2026-Statistics-Analyzer.git
+git clone https://github.com/DeathLord07/IPL-Statistics-Analyzer.git
 cd IPL-2026-Statistics-Analyzer
 python ipl_analyzer.py
 ```
@@ -86,7 +86,7 @@ python ipl_analyzer.py
 ## 📫 Contact
 
 - **GitHub:** [DeathLord07](https://github.com/DeathLord07)
-- **Repository:** [IPL-2025-Statistics-Analyzer](https://github.com/DeathLord07/IPL-2025-Statistics-Analyzer)
+- **Repository:** [IPL-2025-Statistics-Analyzer](https://github.com/DeathLord07/IPL-Statistics-Analyzer)
 
 ---
 

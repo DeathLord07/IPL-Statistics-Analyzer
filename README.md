@@ -1,318 +1,352 @@
-# IPL 2025 Statistics Analyzer
+# IPL 2025 & 2026 Statistics Analyzer — Class 12 IP & CS Python Projects (CBSE Practical)
 
-A comprehensive Python project for analyzing IPL 2025 cricket statistics using pandas and matplotlib.
+**IPL 2025 and 2026 Statistics Analyzers** are complete, ready-to-submit Python projects for CBSE Class 12 **Informatics Practices (IP)** and **Computer Science (CS)** practical examinations. Built with **pandas**, **matplotlib**, and **seaborn**, these cricket statistics analyzers process real IPL data from both the 2025 and 2026 seasons to deliver batting, bowling, fielding, and team performance insights through interactive command-line interfaces and lightweight **tkinter GUIs**.
 
-## Project Overview
-
-This project provides a complete data analysis toolkit for the IPL (Indian Premier League) 2025 season. It includes real statistical data from the tournament and offers various visualization and analysis capabilities.
-
-## Features
-
-- **Comprehensive Statistics**: Batting, bowling, fielding, and team performance data
-- **Data Visualization**: Interactive charts and graphs using matplotlib and seaborn
-- **Performance Analytics**: Player comparisons, team rankings, and trend analysis
-- **Export Capabilities**: Generate reports and save visualizations
-- **Real IPL 2025 Data**: Based on actual tournament statistics
-
-## Dataset Information
-
-The project includes four main datasets:
-
-### 1. Batting Statistics (`ipl_2025_batting_stats.csv`)
-- **Top Performers**: Sai Sudharsan (GT) leads with 759 runs, followed by Suryakumar Yadav (MI) with 717 runs
-- **Fields**: Player, Team, Matches, Runs, Average, Strike Rate, Fours, Sixes, Highest Score
-- **Key Insights**: 15 top batsmen across all IPL teams
-
-### 2. Bowling Statistics (`ipl_2025_bowling_stats.csv`)
-- **Purple Cap Winner**: Prasidh Krishna (GT) with 25 wickets
-- **Fields**: Player, Team, Matches, Wickets, Economy, Average, Strike Rate, Best Figures
-- **Key Insights**: Top 15 bowlers including pace and spin specialists
-
-### 3. Fielding Statistics (`ipl_2025_fielding_stats.csv`)
-- **Best Fielder**: Shimron Hetmyer (RR) with 13 catches
-- **Fields**: Player, Team, Matches, Catches, Run Outs, Dismissals
-- **Key Insights**: Top 10 fielders showcasing safe hands
-
-### 4. Team Statistics (`ipl_2025_team_stats.csv`)
-- **Champions**: Royal Challengers Bengaluru defeated Punjab Kings in the final
-- **Fields**: Team, Position, Matches, Won, Lost, Points, NRR, Total Runs, Wickets, Highest Total
-- **Key Insights**: Complete league standings and performance metrics
-
-## Installation Requirements
-
-```python
-import pandas as pd
-import matplotlib.pyplot as plt
-import seaborn as sns
-import numpy as np
-from datetime import datetime
-```
-
-## Quick Start Guide
-
-### 1. Load the Data
-```python
-import pandas as pd
-import matplotlib.pyplot as plt
-import seaborn as sns
-
-# Load datasets
-batting_df = pd.read_csv('ipl_2025_batting_stats.csv')
-bowling_df = pd.read_csv('ipl_2025_bowling_stats.csv')
-fielding_df = pd.read_csv('ipl_2025_fielding_stats.csv')
-team_df = pd.read_csv('ipl_2025_team_stats.csv')
-
-print("Data loaded successfully!")
-print(f"Batting data shape: {batting_df.shape}")
-print(f"Bowling data shape: {bowling_df.shape}")
-```
-
-### 2. Basic Analysis Examples
-
-#### Top Run Scorers Analysis
-```python
-# Display top 10 run scorers
-top_batsmen = batting_df.nlargest(10, 'Runs')[['Player', 'Team', 'Runs', 'Average', 'Strike_Rate']]
-print("Top 10 Run Scorers:")
-print(top_batsmen)
-
-# Visualize top scorers
-plt.figure(figsize=(12, 6))
-plt.bar(top_batsmen['Player'], top_batsmen['Runs'])
-plt.title('IPL 2025 - Top 10 Run Scorers')
-plt.xlabel('Players')
-plt.ylabel('Runs')
-plt.xticks(rotation=45)
-plt.tight_layout()
-plt.show()
-```
-
-#### Bowling Analysis
-```python
-# Top wicket takers
-top_bowlers = bowling_df.nlargest(10, 'Wickets')[['Player', 'Team', 'Wickets', 'Economy', 'Average']]
-print("Top 10 Wicket Takers:")
-print(top_bowlers)
-
-# Economy vs Wickets scatter plot
-plt.figure(figsize=(10, 6))
-plt.scatter(bowling_df['Economy'], bowling_df['Wickets'], alpha=0.7)
-plt.xlabel('Economy Rate')
-plt.ylabel('Wickets')
-plt.title('Economy Rate vs Wickets - IPL 2025')
-for i, player in enumerate(bowling_df['Player']):
-    plt.annotate(player, (bowling_df['Economy'][i], bowling_df['Wickets'][i]), 
-                xytext=(5, 5), textcoords='offset points', fontsize=8)
-plt.tight_layout()
-plt.show()
-```
-
-#### Team Performance Analysis
-```python
-# Team standings visualization
-plt.figure(figsize=(12, 8))
-plt.subplot(2, 2, 1)
-plt.bar(team_df['Team'], team_df['Points'])
-plt.title('IPL 2025 Points Table')
-plt.xlabel('Teams')
-plt.ylabel('Points')
-plt.xticks(rotation=45)
-
-plt.subplot(2, 2, 2)
-plt.bar(team_df['Team'], team_df['NRR'])
-plt.title('Net Run Rate by Team')
-plt.xlabel('Teams')
-plt.ylabel('Net Run Rate')
-plt.xticks(rotation=45)
-
-plt.subplot(2, 2, 3)
-plt.bar(team_df['Team'], team_df['Total_Runs'])
-plt.title('Total Runs by Team')
-plt.xlabel('Teams')
-plt.ylabel('Total Runs')
-plt.xticks(rotation=45)
-
-plt.subplot(2, 2, 4)
-plt.bar(team_df['Team'], team_df['Won'])
-plt.title('Matches Won by Team')
-plt.xlabel('Teams')
-plt.ylabel('Matches Won')
-plt.xticks(rotation=45)
-
-plt.tight_layout()
-plt.show()
-```
-
-### 3. Advanced Analysis Functions
-
-#### Player Performance Comparison
-```python
-def compare_batsmen(player1, player2):
-    """Compare two batsmen's performance"""
-    p1_data = batting_df[batting_df['Player'] == player1].iloc[0]
-    p2_data = batting_df[batting_df['Player'] == player2].iloc[0]
-    
-    metrics = ['Runs', 'Average', 'Strike_Rate', 'Fours', 'Sixes']
-    p1_values = [p1_data[metric] for metric in metrics]
-    p2_values = [p2_data[metric] for metric in metrics]
-    
-    x = range(len(metrics))
-    width = 0.35
-    
-    plt.figure(figsize=(10, 6))
-    plt.bar([i - width/2 for i in x], p1_values, width, label=player1)
-    plt.bar([i + width/2 for i in x], p2_values, width, label=player2)
-    
-    plt.xlabel('Metrics')
-    plt.ylabel('Values')
-    plt.title(f'Performance Comparison: {player1} vs {player2}')
-    plt.xticks(x, metrics)
-    plt.legend()
-    plt.tight_layout()
-    plt.show()
-
-# Example usage
-compare_batsmen('Sai Sudharsan', 'Suryakumar Yadav')
-```
-
-#### Team Analysis Function
-```python
-def analyze_team_performance(team_name):
-    """Analyze a specific team's performance"""
-    team_info = team_df[team_df['Team'] == team_name].iloc[0]
-    team_batsmen = batting_df[batting_df['Team'] == team_name]
-    team_bowlers = bowling_df[bowling_df['Team'] == team_name]
-    team_fielders = fielding_df[fielding_df['Team'] == team_name]
-    
-    print(f"=== {team_name} Performance Analysis ===")
-    print(f"Position: {team_info['Position']}")
-    print(f"Points: {team_info['Points']} | Won: {team_info['Won']} | Lost: {team_info['Lost']}")
-    print(f"Net Run Rate: {team_info['NRR']}")
-    print(f"Total Runs: {team_info['Total_Runs']}")
-    
-    print(f"\nTop Batsmen:")
-    if not team_batsmen.empty:
-        print(team_batsmen[['Player', 'Runs', 'Average', 'Strike_Rate']].to_string(index=False))
-    
-    print(f"\nTop Bowlers:")
-    if not team_bowlers.empty:
-        print(team_bowlers[['Player', 'Wickets', 'Economy', 'Average']].to_string(index=False))
-    
-    print(f"\nTop Fielders:")
-    if not team_fielders.empty:
-        print(team_fielders[['Player', 'Catches', 'Matches']].to_string(index=False))
-
-# Example usage
-analyze_team_performance('GT')
-```
-
-### 4. Statistical Insights and Trends
-
-#### Strike Rate vs Average Analysis
-```python
-def batting_efficiency_analysis():
-    """Analyze batting efficiency (Strike Rate vs Average)"""
-    plt.figure(figsize=(12, 8))
-    
-    # Create scatter plot
-    colors = plt.cm.Set3(range(len(batting_df)))
-    scatter = plt.scatter(batting_df['Average'], batting_df['Strike_Rate'], 
-                         c=colors, s=batting_df['Runs']/10, alpha=0.7)
-    
-    # Add player labels
-    for i, player in enumerate(batting_df['Player']):
-        plt.annotate(player, (batting_df['Average'][i], batting_df['Strike_Rate'][i]),
-                    xytext=(5, 5), textcoords='offset points', fontsize=8)
-    
-    plt.xlabel('Batting Average')
-    plt.ylabel('Strike Rate')
-    plt.title('IPL 2025: Batting Efficiency Analysis\n(Bubble size represents total runs)')
-    plt.grid(True, alpha=0.3)
-    plt.tight_layout()
-    plt.show()
-
-batting_efficiency_analysis()
-```
-
-#### Economy vs Wickets for Bowlers
-```python
-def bowling_efficiency_analysis():
-    """Analyze bowling efficiency"""
-    plt.figure(figsize=(12, 8))
-    
-    # Create scatter plot
-    colors = plt.cm.viridis(range(len(bowling_df)))
-    scatter = plt.scatter(bowling_df['Economy'], bowling_df['Wickets'], 
-                         c=colors, s=100, alpha=0.7)
-    
-    # Add bowler labels
-    for i, bowler in enumerate(bowling_df['Player']):
-        plt.annotate(bowler, (bowling_df['Economy'][i], bowling_df['Wickets'][i]),
-                    xytext=(5, 5), textcoords='offset points', fontsize=8)
-    
-    plt.xlabel('Economy Rate')
-    plt.ylabel('Wickets Taken')
-    plt.title('IPL 2025: Bowling Efficiency Analysis')
-    plt.grid(True, alpha=0.3)
-    
-    # Add efficiency quadrants
-    plt.axhline(y=bowling_df['Wickets'].median(), color='red', linestyle='--', alpha=0.5)
-    plt.axvline(x=bowling_df['Economy'].median(), color='red', linestyle='--', alpha=0.5)
-    
-    plt.tight_layout()
-    plt.show()
-
-bowling_efficiency_analysis()
-```
-
-## Key Tournament Highlights
-
-### Tournament Summary
-- **Winner**: Royal Challengers Bengaluru (first title after 18 years)
-- **Runner-up**: Punjab Kings
-- **Orange Cap**: Sai Sudharsan (GT) - 759 runs
-- **Purple Cap**: Prasidh Krishna (GT) - 25 wickets
-- **MVP**: Suryakumar Yadav (MI)
-
-### Notable Records
-- **Highest Individual Score**: Abhishek Sharma (SRH) - 141
-- **Highest Team Total**: SRH - 286/6 vs RR
-- **Best Bowling Figures**: Multiple players with 5-wicket hauls
-- **Most Catches**: Shimron Hetmyer (RR) - 13 catches
-
-### Team Performance Insights
-- **Punjab Kings** and **RCB** topped the league stage with 19 points each
-- **Mumbai Indians** had the highest NRR (+1.142) despite finishing 4th
-- **SRH** scored the most runs in a single innings (286/6)
-- **Tournament was suspended** briefly due to India-Pakistan crisis
-
-## Project Extensions
-
-### Possible Enhancements
-1. **Predictive Modeling**: Predict player performance for next season
-2. **Interactive Dashboards**: Create web-based dashboards using Plotly/Dash
-3. **Real-time Updates**: Connect to live APIs for current match data
-4. **Advanced Analytics**: Machine learning models for team selection
-5. **Comparison Tools**: Historical IPL data comparison
-
-### Additional Visualizations
-1. **Heatmaps**: Team vs team performance
-2. **Radar Charts**: Player skill comparison
-3. **Timeline Analysis**: Performance trends throughout the season
-4. **Network Graphs**: Player-team relationships
-
-## Data Sources
-
-This project uses real IPL 2025 statistics compiled from:
-- ESPN Cricinfo
-- NDTV Sports
-- Cricbuzz
-- Official IPL sources
-
-## License
-
-This project is for educational and analytical purposes.
+If you are searching for an **IPL Python project**, **Class 12 IP project idea**, **CBSE CS practical project**, or a **cricket statistics analyzer using pandas**, this repository is designed for you.
 
 ---
 
-**Happy Analyzing! 🏏📊**
+## 📁 Repository Structure
+
+| Directory | Version | Description |
+|-----------|---------|-------------|
+| `/IPL 2025 Statistics Analyzer/` | 2025 | Original Class 12 IP/CS project with IPL 2025 data |
+| `/IPL 2026 Statistics Analyzer/` | 2026 | Upgraded version with real IPL 2026 statistics and new features |
+
+---
+
+## 📁 Available Folders
+
+### 📁 IPL 2025 Statistics Analyzer
+**Original Class 12 project for IPL 2025 season.**
+
+- **Location:** `/IPL 2025 Statistics Analyzer/`
+- **Key Files:**
+  - `ipl_analyzer.py` — Main CLI analyzer
+  - `README.md` — Project documentation
+  - `ipl_2025_batting_stats.csv` — IPL 2025 batting data
+  - `ipl_2025_bowling_stats.csv` — IPL 2025 bowling data
+  - `ipl_2025_fielding_stats.csv` — IPL 2025 fielding data
+  - `ipl_2025_team_stats.csv` — IPL 2025 team data
+  - `ipl-2025-analyzer.md` — Design documentation
+  - `setup-guide.md` — Installation guide
+  - `example_usage.py` — Example script
+
+**Search:** `ip l 2025 statistics analyzer class 12 project file`
+
+### 📁 IPL 2026 Statistics Analyzer
+**Upgraded version with real IPL 2026 statistics and new GUI features.**
+
+- **Location:** `/IPL 2026 Statistics Analyzer/`
+- **Key Files:**
+  - `ipl_analyzer.py` — Main CLI analyzer (17 methods, 16 menu options)
+  - `ipl_gui.py` — Tkinter GUI wrapper with dialogs
+  - `example_usage.py` — Example script
+  - `README.md` — SEO-optimized Class 12 project guide
+  - `setup-guide.md` — Installation & student guidance
+  - `ipl-2026-analyzer.md` — Design documentation
+  - `ipl_2026_batting_stats.csv` — IPL 2026 batting data (776 runs, Vaibhav Sooryavanshi)
+  - `ipl_2026_bowling_stats.csv` — IPL 2026 bowling data (29 wickets, Kagiso Rabada)
+  - `ipl_2026_fielding_stats.csv` — IPL 2026 fielding data
+  - `ipl_2026_team_stats.csv` — IPL 2026 team standings
+  - `ipl-2026-analyzer.md` — Design documentation
+  - `setup-guide.md` — Installation & student guidance
+
+**Search:** `ip l 2026 statistics analyzer tkinter gui project`
+
+---
+
+## 🏏 About the Projects
+
+The **IPL 2025 and 2026 Statistics Analyzers** are data analysis toolkits for the Indian Premier League seasons. They load real tournament statistics from CSV files, perform descriptive analysis using **pandas DataFrames**, generate visualizations with **matplotlib** and **seaborn**, and export text reports.
+
+**Confirmed IPL 2025 results included:**
+- **Champion:** Chennai Super Kings
+- **Runner-up:** Punjab Kings
+- **Orange Cap:** Sai Sudharsan (GT) — 759 runs
+- **Purple Cap:** Prasidh Krishna (GT) — 25 wickets
+
+**Confirmed IPL 2026 results included:**
+- **Champion:** Royal Challengers Bengaluru (2nd consecutive title)
+- **Runner-up:** Gujarat Titans
+- **Orange Cap:** Vaibhav Sooryavanshi (RR) — 776 runs
+- **Purple Cap:** Kagiso Rabada (GT) — 29 wickets
+
+Both projects are ideal for students looking for a **Python cricket project**, **IPL data analysis project**, or **Class 12 Informatics Practices project file**.
+
+---
+
+## 🚀 Key Features (2025 Version)
+
+| Feature | Description |
+|---------|-------------|
+| 📊 Tournament Summary | Champion, runner-up, Orange/Purple Cap, points table |
+| 🏏 Top Performers | Top batsmen, bowlers, fielders, and teams |
+| 📈 Data Visualization | Bar charts, scatter plots, pie charts |
+| 💾 CSV Export | (Basic export capabilities) |
+| 🔍 Player Search | Basic search functionality |
+| 🏟️ Team Filter | Team-wise player listing |
+| 📋 Dataset Info | Shape, columns, and data types |
+| 📄 Report Generation | Text report export |
+| 🖥️ CLI Interface | Command-line interface |
+| ✅ Input Validation | Robust menu handling |
+
+**2025 Version Features:**
+- CLI menu with Tournament Summary, Top Performers, Visualizations, Compare Players, Generate Report
+- Core pandas DataFrame operations, matplotlib/seaborn charts
+- IPL 2025 dataset with Chennai Super Kings as champions
+
+**2026 Version Features:**
+- All 2025 features PLUS:
+  - New GUI with dialogs (Search Player, Filter by Team, Dataset Info, Min Matches Filter, Column Descriptions, Clear Screen)
+  - Real IPL 2026 statistics
+  - Auto-saving charts as PNG
+  - CSV export functionality
+  - Enhanced input validation
+
+---
+
+## 🛠 Technology Stack (Both Versions)
+
+- **Language:** Python 3.8+
+- **Data Analysis:** pandas
+- **Visualization:** matplotlib, seaborn
+- **GUI:** tkinter (built-in with Python)
+- **Data Format:** CSV
+- **IDE/Editor:** Any text editor or IDE (VS Code, PyCharm, IDLE)
+
+---
+
+## 📁 Dataset Details
+
+### IPL 2025 Datasets (4 files)
+| File | Contents | Rows |
+|------|----------|------|
+| `ipl_2025_batting_stats.csv` | Player, Team, Matches, Runs, Average, Strike_Rate, Fours, Sixes, Highest_Score | 15 |
+| `ipl_2025_bowling_stats.csv` | Player, Team, Matches, Wickets, Economy, Average, Strike_Rate, Best_Figures | 15 |
+| `ipl_2025_fielding_stats.csv` | Player, Team, Matches, Catches, Run_Outs, Dismissals | 10 |
+| `ipl_2025_team_stats.csv` | Team, Position, Matches, Won, Lost, Points, NRR, Total_Runs, Total_Wickets, Highest_Total | 10 |
+
+### IPL 2026 Datasets (4 files)
+| File | Contents | Rows |
+|------|----------|------|
+| `ipl_2026_batting_stats.csv` | Player, Team, Matches, Runs, Average, Strike_Rate, Fours, Sixes, Highest_Score | 15 |
+| `ipl_2026_bowling_stats.csv` | Player, Team, Matches, Wickets, Economy, Average, Strike_Rate, Best_Figures | 15 |
+| `ipl_2026_fielding_stats.csv` | Player, Team, Matches, Catches, Run_Outs, Dismissals | 10 |
+| `ipl_2026_team_stats.csv` | Team, Position, Matches, Won, Lost, Points, NRR, Total_Runs, Total_Wickets, Highest_Total | 10 |
+
+---
+
+## ⚙ Installation & Setup
+
+### Prerequisites
+
+Install the required Python libraries for **both versions**:
+
+```bash
+pip install pandas matplotlib seaborn numpy
+```
+
+### Step-by-Step
+
+1. Download both project folders:
+   - `/IPL 2025 Statistics Analyzer/`
+   - `/IPL 2026 Statistics Analyzer/`
+2. Ensure all CSV files and Python scripts are in the **same directory** for each version.
+3. Run the CLI version for either year:
+   ```bash
+   python ipl_analyzer.py
+   ```
+4. Or run the GUI version:
+   ```bash
+   python ipl_gui.py
+   ```
+
+> **Note:** `tkinter` comes bundled with Python on most systems. If charts do not display on Linux, install `sudo apt-get install python3-tk`.
+
+---
+
+## 🖥 How to Run
+
+### For IPL 2025:
+
+**Option A — CLI:**
+
+```bash
+python ipl_analyzer.py
+```
+
+**Option B — GUI:**
+
+```bash
+python ipl_gui.py
+```
+
+### For IPL 2026:
+
+**Option A — CLI:**
+
+```bash
+python ipl_analyzer.py
+```
+
+**Option B — GUI:**
+
+```bash
+python ipl_gui.py
+```
+
+Both the CLI and GUI versions are available for both 2025 and 2026. The 2026 GUI includes the new dialog-based features.
+
+---
+
+## 📋 Menu Options
+
+### IPL 2026 Enhanced Menu (16 options):
+| Choice | Option | Purpose |
+|--------|--------|---------|
+| `1` | Tournament Summary | Champion, awards, top 4 teams |
+| `2` | Top Batting Performers | Leading run scorers |
+| `3` | Top Bowling Performers | Leading wicket takers |
+| `4` | Top Fielding Performers | Best fielders by catches |
+| `5` | Top Teams (Points Table) | Full league standings |
+| `6` | Visualize Top Batsmen | Charts saved as PNG |
+| `7` | Visualize Bowling Analysis | Bowling charts saved as PNG |
+| `8` | Team Analysis | Complete team performance charts |
+| `9` | Compare Players | Side-by-side player comparison |
+| `e` | Export Top Performers to CSV | Save tables to CSV |
+| `s` | Search Player by Name | Find player across all datasets |
+| `t` | Filter by Team | Team-wise player listing |
+| `i` | Dataset Information | Shape, columns, data types |
+| `m` | Filter by Minimum Matches | Players with ≥ N matches |
+| `d` | Column Descriptions | Data dictionary |
+| `c` | Clear Screen | Clear console |
+| `0` | Generate Report | Export text report |
+| `x` | Exit | Close application |
+
+### IPL 2025 Standard Menu (10 options):
+| Choice | Option | Purpose |
+|--------|--------|---------|
+| `1` | Tournament Summary | Champion, awards, top 4 teams |
+| `2` | Top Batting Performers | Leading run scorers |
+| `3` | Top Bowling Performers | Leading wicket takers |
+| `4` | Top Fielding Performers | Best fielders by catches |
+| `5` | Top Teams (Points Table) | Full league standings |
+| `6` | Visualize Top Batsmen | Charts displayed |
+| `7` | Visualize Bowling Analysis | Bowling charts displayed |
+| `8` | Team Analysis | Complete team performance charts |
+| `9` | Compare Players | Side-by-side player comparison |
+| `0` | Generate Report | Export text report |
+| `x` | Exit | Close application |
+
+---
+
+## 🎓 Class 12 IP / CS Project Guide (Both Versions)
+
+This project is specifically designed for **CBSE Class 12 Informatics Practices (065)** and **Computer Science (083)** practical project submissions.
+
+### Project Title Suggestions
+- "IPL 2025/2026 Statistics Analyzer using Python and pandas"
+- "Cricket Data Analysis Project: IPL [2025/2026] with matplotlib"
+- "Sports Statistics Analyzer — IPL [2025/2026] (Python, pandas, seaborn)"
+
+### What to Include in Your Project File
+- **Title page:** Your name, school, class (XII), subject (IP/CS), academic year 2025–26 or 2026–27, teacher's name
+- **Introduction:** Brief description of IPL [2025/2026] and the need for sports data analysis
+- **Objectives:** List what your project achieves (loading CSV, analyzing, visualizing, reporting)
+- **Software & Hardware Requirements:** Python 3.8+, pandas, matplotlib, seaborn, numpy
+- **Code Listing:** Screenshots or printouts of `ipl_analyzer.py` and `ipl_gui.py`
+- **Output Screenshots:** Menu interface, tournament summary, charts, exported `.txt` report
+- **Learning Outcomes:** What you learned (pandas, matplotlib, file handling, exception handling, GUI programming)
+- **Bibliography:** Data sources (Wikipedia, Wisden, BBC Sport, iplt20.com, ESPNcricinfo)
+
+### Sample Declaration Text
+> "I hereby declare that the project 'IPL 2025/2026 Statistics Analyzer' is my own original work prepared for the CBSE Class 12 Informatics Practices / Computer Science practical examination. The data used is compiled from public IPL [2025/2026] statistics, and the code has been developed using Python with pandas and matplotlib."
+
+---
+
+## 🔧 Project Extensions for Extra Marks
+
+Both versions support extensions to impress the practical examiner:
+
+1. **Save charts as PNG images** — Already included (`plt.savefig()` before `plt.show()`)
+2. **Export tables to CSV/Excel** — Already included (menu option `e` in 2026)
+3. **Add input validation to the menu** — Already included
+4. **Build a tkinter GUI** — Already included — run `python ipl_gui.py`
+5. **Add a search bar** — Already included (menu option `s` in 2026)
+6. **Collect your own season data** — Replace the CSV files with updated statistics
+7. **Add more visualizations:** Head-to-head team comparison, player consistency charts
+8. **Add a SQLite database** — Store and query match data using SQL
+
+---
+
+## ❓ FAQ — Frequently Asked Questions
+
+**Q: Is this suitable for Class 12 IP and CS projects?**
+A: Yes. It covers pandas, matplotlib, file handling, exception handling, and tkinter GUI — all core CBSE Class 12 IP/CS practical topics.
+
+**Q: Do I need to install tkinter separately?**
+A: No. tkinter comes built-in with Python on Windows and macOS. On Linux, you may need `sudo apt-get install python3-tk`.
+
+**Q: Can I use my own IPL data?**
+A: Yes. Replace the CSV files with your own data, keeping the same column headers, and re-run the analyzer.
+
+**Q: How do I capture output for my project file?**
+A: Run `python ipl_analyzer.py`, take screenshots of the menu, summary, charts, and exported report, and paste them into your project document.
+
+**Q: What's the difference between 2025 and 2026 versions?**
+A: The 2026 version includes a new tkinter GUI with dialogs, real IPL 2026 statistics, auto-saving charts as PNG, CSV export functionality, and enhanced input validation. The 2025 version is the original CLI-based project.
+
+**Q: What if I get a "ModuleNotFoundError"?**
+A: Run `pip install pandas matplotlib seaborn numpy` to install missing libraries.
+
+---
+
+## 📂 Project Structure
+
+### IPL 2025 Statistics Analyzer
+```
+ipl-2025-stats-analyzer/
+├── ipl_analyzer.py              # Main CLI application
+├── example_usage.py             # Example usage script
+├── ipl_2025_batting_stats.csv   # Batting statistics
+├── ipl_2025_bowling_stats.csv   # Bowling statistics
+├── ipl_2025_fielding_stats.csv  # Fielding statistics
+├── ipl_2025_team_stats.csv      # Team statistics
+└── README.md                    # Project documentation
+```
+
+### IPL 2026 Statistics Analyzer
+```
+ipl-2026-stats-analyzer/
+├── ipl_analyzer.py              # Main CLI application (17 methods)
+├── ipl_gui.py                   # Tkinter GUI wrapper
+├── example_usage.py             # Example usage script
+├── ipl_2026_batting_stats.csv   # Batting statistics
+├── ipl_2026_bowling_stats.csv   # Bowling statistics
+├── ipl_2026_fielding_stats.csv  # Fielding statistics
+├── ipl_2026_team_stats.csv      # Team statistics
+├── ipl-2026-analyzer.md         # Design documentation
+├── setup-guide.md               # Installation & student guidance
+└── README.md                    # SEO-optimized project documentation
+```
+
+---
+
+## 📚 References
+
+- Official IPL statistics: iplt20.com
+- ESPNcricinfo, Cricbuzz, NDTV Sports
+- Wisden and BBC Sport — IPL 2025/2026 season statistics
+- Python official documentation: pandas, matplotlib, seaborn
+- CBSE Class 12 Informatics Practices (065) and Computer Science (083) curriculum
+
+---
+
+<div align="center">
+
+**IPL 2025 & 2026 Statistics Analyzers — Ready for Class 12 IP & CBSE CS Practical Projects**
+
+🏏 Built with Python • pandas • matplotlib • tkinter
+
+</div>

@@ -1,25 +1,27 @@
-# IPL 2025 Statistics Analyzer — Class 12 Informatics Practices Project
+# ipl-statistics-analyzer - IPL 2025 Statistics Analyzer
 
-**IPL 2025 Statistics Analyzer** is a Python-based cricket data analysis project designed for CBSE Class 12 **Informatics Practices (IP)** practical examinations. Built with **pandas** and **matplotlib**, this project processes real IPL 2025 statistics to deliver batting, bowling, fielding, and team performance insights.
+**ipl-statistics-analyzer** is a Python-based cricket data analysis project designed for CBSE Class 12 **Informatics Practices (IP)** practical examinations. Built with **pandas** and **matplotlib**, this project processes real IPL 2025 statistics to deliver batting, bowling, fielding, and team performance insights.
 
 **Search Keywords:** IPL 2025 statistics analyzer, Class 12 IP project, CBSE practical, cricket data analysis, pandas project.
 
-**Also available:** IPL 2026 Statistics Analyzer — Upgraded version with real IPL 2026 statistics and new tkinter GUI features. [Read more](/IPL-2026-Statistics-Analyzer/README.md).
+**Repository:** ipl-statistics-analyzer
+
+**Also available:** ipl-statistics-analyzer-2026 - Upgraded version with real IPL 2026 statistics and new tkinter GUI features.
 
 ---
 
 ## 📁 Repository
 
-- **Location:** `/IPL 2025 Statistics Analyzer/`
+- **Location:** `ipl-statistics-analyzer-2025/`
 - **Original Class 12 IP/CS project** with IPL 2025 data
-- **Also available:** `/IPL 2026 Statistics Analyzer/` — Upgraded version with real IPL 2026 statistics and new tkinter GUI features
+- **Also available:** `ipl-statistics-analyzer-2026` - Upgraded version with real IPL 2026 statistics and new tkinter GUI features
 
 ---
 
 ## 📁 Repository Structure
 
 ```
-ipl-2025-stats-analyzer/
+ipl-statistics-analyzer-2025/
 ├── ipl_analyzer.py              # Main CLI application
 ├── example_usage.py             # Example usage script
 ├── ipl_2025_batting_stats.csv   # Batting statistics (IPL 2025)
@@ -95,6 +97,6 @@ Expected CSV files in the project folder:
 
 <div align="center">
 
-**IPL 2025 Statistics Analyzer — Class 12 Informatics Practices Project**
+**ipl-statistics-analyzer - IPL 2025 Statistics Analyzer**
 
 </div>

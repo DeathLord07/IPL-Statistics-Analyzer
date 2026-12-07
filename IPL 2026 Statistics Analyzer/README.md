@@ -1,46 +1,82 @@
-# IPL 2026 Statistics Analyzer — Class 12 IP & CS Python Project (CBSE Practical)
+# IPL 2025 & 2026 Statistics Analyzer — Class 12 IP & CS Python Projects (CBSE Practical)
 
-**IPL 2026 Statistics Analyzer** is a complete, ready-to-submit Python project for CBSE Class 12 **Informatics Practices (IP)** and **Computer Science (CS)** practical examinations. Built with **pandas**, **matplotlib**, and **seaborn**, this cricket statistics analyzer processes real IPL 2026 data to deliver batting, bowling, fielding, and team performance insights through an interactive command-line interface and a lightweight **tkinter GUI**.
+**IPL 2025 and 2026 Statistics Analyzers** are complete, ready-to-submit Python projects for CBSE Class 12 **Informatics Practices (IP)** and **Computer Science (CS)** practical examinations. Built with **pandas**, **matplotlib**, and **seaborn**, these cricket statistics analyzers process real IPL data from both the 2025 and 2026 seasons to deliver batting, bowling, fielding, and team performance insights through interactive command-line interfaces and lightweight **tkinter GUIs**.
 
-If you are searching for an **IPL 2026 Python project**, **Class 12 IP project idea**, **CBSE CS practical project**, or a **cricket statistics analyzer using pandas**, this project is designed for you.
-
----
-
-## 📑 Table of Contents
-
-- [About the Project](#about-the-project)
-- [Key Features](#key-features)
-- [Technology Stack](#technology-stack)
-- [Dataset Details](#dataset-details)
-- [Installation & Setup](#installation--setup)
-- [How to Run](#how-to-run)
-- [Menu Options](#menu-options)
-- 🎓 Class 12 IP / CS Project Guide](#-class-12-ip--cs-project-guide)
-- [Learning Outcomes](#learning-outcomes)
-- [Project Extensions for Extra Marks](#project-extensions-for-extra-marks)
-- [FAQ — Frequently Asked Questions](#faq---frequently-asked-questions)
-- [Project Structure](#project-structure)
-- [References](#references)
+If you are searching for an **IPL Python project**, **Class 12 IP project idea**, **CBSE CS practical project**, or a **cricket statistics analyzer using pandas**, this organization is designed for you.
 
 ---
 
-## 🏏 About the Project
+## 📁 Repository Structure
 
-The **IPL 2026 Statistics Analyzer** is a data analysis toolkit for the Indian Premier League 2026 season (TATA IPL 2026, 28 March – 31 May 2026). It loads real tournament statistics from CSV files, performs descriptive analysis using **pandas DataFrames**, generates visualizations with **matplotlib** and **seaborn**, and exports text reports.
+| Directory | Version | Description |
+|-----------|---------|-------------|
+| `/IPL 2025 Statistics Analyzer/` | 2025 | Original Class 12 IP/CS project with IPL 2025 data |
+| `/IPL 2026 Statistics Analyzer/` | 2026 | Upgraded version with real IPL 2026 statistics and new features |
+
+---
+
+## 📁 Available Folders
+
+### 📁 IPL 2025 Statistics Analyzer
+**Original Class 12 project for IPL 2025 season.**
+
+- **Location:** `/workspace/IPL 2025 Statistics Analyzer/`
+- **Key Files:**
+  - `ipl_analyzer.py` — Main CLI analyzer
+  - `README.md` — Project documentation
+  - `ipl_2025_batting_stats.csv` — IPL 2025 batting data
+  - `ipl_2025_bowling_stats.csv` — IPL 2025 bowling data
+  - `ipl_2025_fielding_stats.csv` — IPL 2025 fielding data
+  - `ipl_2025_team_stats.csv` — IPL 2025 team data
+  - `ipl-2025-analyzer.md` — Design documentation
+  - `setup-guide.md` — Installation guide
+  - `example_usage.py` — Example script
+
+**Search:** `ip l 2025 statistics analyzer class 12 project file`
+
+### 📁 IPL 2026 Statistics Analyzer
+**Upgraded version with real IPL 2026 statistics and new GUI features.**
+
+- **Location:** `/workspace/IPL 2026 Statistics Analyzer/`
+- **Key Files:**
+  - `ipl_analyzer.py` — Main CLI analyzer (17 methods, 16 menu options)
+  - `ipl_gui.py` — Tkinter GUI wrapper with dialogs
+  - `example_usage.py` — Example script
+  - `README.md` — SEO-optimized Class 12 project guide
+  - `setup-guide.md` — Installation & troubleshooting guide
+  - `ipl-2026-analyzer.md` — Design documentation
+  - `ipl_2026_batting_stats.csv` — IPL 2026 batting data (776 runs, Vaibhav Sooryavanshi)
+  - `ipl_2026_bowling_stats.csv` — IPL 2026 bowling data (29 wickets, Kagiso Rabada)
+  - `ipl_2026_fielding_stats.csv` — IPL 2026 fielding data
+  - `ipl_2026_team_stats.csv` — IPL 2026 team standings
+  - `ipl-2026-analyzer.md` — Design documentation
+  - `setup-guide.md` — Installation & student guidance
+
+**Search:** `ip l 2026 statistics analyzer tkinter gui project`
+
+---
+
+## 🏏 About the Projects
+
+The **IPL 2025 and 2026 Statistics Analyzers** are data analysis toolkits for the Indian Premier League seasons. They load real tournament statistics from CSV files, perform descriptive analysis using **pandas DataFrames**, generate visualizations with **matplotlib** and **seaborn**, and export text reports.
+
+**Confirmed IPL 2025 results included:**
+- **Champion:** Chennai Super Kings
+- **Runner-up:** Punjab Kings
+- **Orange Cap:** Sai Sudharsan (GT) — 759 runs
+- **Purple Cap:** Prasidh Krishna (GT) — 25 wickets
 
 **Confirmed IPL 2026 results included:**
 - **Champion:** Royal Challengers Bengaluru (2nd consecutive title)
 - **Runner-up:** Gujarat Titans
 - **Orange Cap:** Vaibhav Sooryavanshi (RR) — 776 runs
 - **Purple Cap:** Kagiso Rabada (GT) — 29 wickets
-- **MVP:** Vaibhav Sooryavanshi (RR)
-- **Playoff Teams:** RCB, GT, SRH, RR
 
-This project is ideal for students looking for a **Python cricket project**, **IPL data analysis project**, or **Class 12 Informatics Practices project file**.
+Both projects are ideal for students looking for a **Python cricket project**, **IPL data analysis project**, or **Class 12 Informatics Practices project file**.
 
 ---
 
-## 🚀 Key Features
+## 🚀 Key Features (2026 Version)
 
 | Feature | Description |
 |---------|-------------|
@@ -54,12 +90,25 @@ This project is ideal for students looking for a **Python cricket project**, **I
 | 📊 Min Matches Filter | Filter players by matches played |
 | 📖 Column Descriptions | Full data dictionary for all datasets |
 | 📄 Report Generation | Export comprehensive text analysis report |
-| 🖥️ tkinter GUI | Optional graphical user interface (`ipl_gui.py`) |
+| 🖥️ tkinter GUI | Optional graphical user interface |
 | ✅ Input Validation | Robust menu and input error handling |
+
+**2025 Version Features:**
+- CLI menu with Tournament Summary, Top Performers, Visualizations, Compare Players, Generate Report
+- Core pandas DataFrame operations, matplotlib/seaborn charts
+- IPL 2025 dataset with Chennai Super Kings as champions
+
+**2026 Version Features:**
+- All 2025 features PLUS:
+  - New GUI with dialogs (Search Player, Filter by Team, Dataset Info, Min Matches Filter, Column Descriptions, Clear Screen)
+  - Real IPL 2026 statistics
+  - Auto-saving charts as PNG
+  - CSV export functionality
+  - Enhanced input validation
 
 ---
 
-## 🛠 Technology Stack
+## 🛠 Technology Stack (Both Versions)
 
 - **Language:** Python 3.8+
 - **Data Analysis:** pandas
@@ -72,8 +121,15 @@ This project is ideal for students looking for a **Python cricket project**, **I
 
 ## 📁 Dataset Details
 
-The project includes four real IPL 2026 CSV datasets:
+### IPL 2025 Datasets (4 files)
+| File | Contents | Rows |
+|------|----------|------|
+| `ipl_2025_batting_stats.csv` | Player, Team, Matches, Runs, Average, Strike_Rate, Fours, Sixes, Highest_Score | 15 |
+| `ipl_2025_bowling_stats.csv` | Player, Team, Matches, Wickets, Economy, Average, Strike_Rate, Best_Figures | 15 |
+| `ipl_2025_fielding_stats.csv` | Player, Team, Matches, Catches, Run_Outs, Dismissals | 10 |
+| `ipl_2025_team_stats.csv` | Team, Position, Matches, Won, Lost, Points, NRR, Total_Runs, Total_Wickets, Highest_Total | 10 |
 
+### IPL 2026 Datasets (4 files)
 | File | Contents | Rows |
 |------|----------|------|
 | `ipl_2026_batting_stats.csv` | Player, Team, Matches, Runs, Average, Strike_Rate, Fours, Sixes, Highest_Score | 15 |
@@ -87,7 +143,7 @@ The project includes four real IPL 2026 CSV datasets:
 
 ### Prerequisites
 
-Install the required Python libraries:
+Install the required Python libraries for **both versions**:
 
 ```bash
 pip install pandas matplotlib seaborn numpy
@@ -95,9 +151,11 @@ pip install pandas matplotlib seaborn numpy
 
 ### Step-by-Step
 
-1. Download or clone this project folder.
-2. Ensure all CSV files and Python scripts are in the **same directory**.
-3. Run the CLI version:
+1. Download both project folders:
+   - `/IPL 2025 Statistics Analyzer/`
+   - `/IPL 2026 Statistics Analyzer/`
+2. Ensure all CSV files and Python scripts are in the **same directory** for each version.
+3. Run the CLI version for either year:
    ```bash
    python ipl_analyzer.py
    ```
@@ -112,23 +170,39 @@ pip install pandas matplotlib seaborn numpy
 
 ## 🖥 How to Run
 
-**Option A — Command Line Interface (Recommended for project files):**
+### For IPL 2025:
+
+**Option A — CLI:**
 
 ```bash
 python ipl_analyzer.py
 ```
 
-**Option B — Graphical User Interface:**
+**Option B — GUI:**
 
 ```bash
 python ipl_gui.py
 ```
 
-The CLI menu lets you view summaries, top performers, charts, search players, filter teams, export CSVs, and generate reports — perfect for capturing screenshots for your Class 12 project file.
+### For IPL 2026:
+
+**Option A — CLI:**
+
+```bash
+python ipl_analyzer.py
+```
+
+**Option B — GUI:**
+
+```bash
+python ipl_gui.py
+```
+
+Both the CLI and GUI versions are available for both 2025 and 2026. The 2026 GUI includes the new dialog-based features.
 
 ---
 
-## 📋 Menu Options
+## 📋 Menu Options (2026 Version Enhanced)
 
 | Choice | Option | Purpose |
 |--------|--------|---------|
@@ -140,8 +214,8 @@ The CLI menu lets you view summaries, top performers, charts, search players, fi
 | `6` | Visualize Top Batsmen | Charts saved as PNG |
 | `7` | Visualize Bowling Analysis | Bowling charts saved as PNG |
 | `8` | Team Analysis | Complete team performance charts |
-| `9` | Compare Players | Side-by-side batsman/bowler comparison |
-| `e` | Export Top Performers to CSV | Save tables to CSV files |
+| `9` | Compare Players | Side-by-side player comparison |
+| `e` | Export Top Performers to CSV | Save tables to CSV |
 | `s` | Search Player by Name | Find player across all datasets |
 | `t` | Filter by Team | Team-wise player listing |
 | `i` | Dataset Information | Shape, columns, data types |
@@ -151,55 +225,43 @@ The CLI menu lets you view summaries, top performers, charts, search players, fi
 | `0` | Generate Report | Export text report |
 | `x` | Exit | Close application |
 
+**2025 Menu Options:** `1-9, 0, x` (standard CLI menu)
+
 ---
 
-## 🎓 Class 12 IP / CS Project Guide
+## 🎓 Class 12 IP / CS Project Guide (Both Versions)
 
-This project is specifically designed for **CBSE Class 12 Informatics Practices (065)** and **Computer Science (083)** practical project submissions. Below is a step-by-step guide to adapt it for your board project.
+This project is specifically designed for **CBSE Class 12 Informatics Practices (065)** and **Computer Science (083)** practical project submissions. See each version's README for detailed guides.
 
-### 1. Project Title Suggestions
-- "IPL 2026 Statistics Analyzer using Python and pandas"
-- "Cricket Data Analysis Project: IPL 2026 with matplotlib"
-- "Sports Statistics Analyzer — IPL 2026 (Python, pandas, seaborn)"
+### Project Title Suggestions
+- "IPL 2025/2026 Statistics Analyzer using Python and pandas"
+- "Cricket Data Analysis Project: IPL [2025/2026] with matplotlib"
+- "Sports Statistics Analyzer — IPL [2025/2026] (Python, pandas, seaborn)"
 
-### 2. What to Include in Your Project File
-- **Title page:** Your name, school, class (XII), subject (IP/CS), academic year 2026–27, teacher's name
-- **Introduction:** Brief description of IPL 2026 and the need for sports data analysis
-- **Objectives:** List what your project achieves (loading CSV, analyzing, visualizing, reporting)
+### What to Include in Your Project File
+- **Title page:** Your name, school, class (XII), subject (IP/CS), academic year, teacher's name
+- **Introduction:** Brief description of IPL [2025/2026] and the need for sports data analysis
+- **Objectives:** List what your project achieves
 - **Software & Hardware Requirements:** Python 3.8+, pandas, matplotlib, seaborn, numpy
 - **Code Listing:** Screenshots or printouts of `ipl_analyzer.py` and `ipl_gui.py`
-- **Output Screenshots:** Menu interface, tournament summary, charts, exported `.txt` report
+- **Output Screenshots:** Menu interface, summary, charts, exported `.txt` report
 - **Learning Outcomes:** What you learned (pandas, matplotlib, file handling, exception handling, GUI programming)
 - **Bibliography:** Data sources (Wikipedia, Wisden, BBC Sport, iplt20.com, ESPNcricinfo)
 
-### 3. Sample Declaration Text for Project File
-> "I hereby declare that the project 'IPL 2026 Statistics Analyzer' is my own original work prepared for the CBSE Class 12 Informatics Practices / Computer Science practical examination. The data used is compiled from public IPL 2026 statistics, and the code has been developed using Python with pandas and matplotlib."
-
----
-
-## 📚 Learning Outcomes
-
-By working on this project, students demonstrate the following CBSE-aligned skills:
-
-- **Data handling with pandas:** `read_csv`, DataFrame creation, `nlargest`, `idxmax`, filtering, aggregation
-- **Data visualization:** Bar charts, scatter plots, pie charts using matplotlib and seaborn
-- **File handling:** Reading CSVs, writing text reports with `datetime` stamps, exporting DataFrames to CSV
-- **Modular programming:** Reusable `IPLAnalyzer` class with methods
-- **Interactive CLI:** Menu-driven program with user input
-- **Exception handling:** `FileNotFoundError`, `IndexError`, `ValueError`, input validation
-- **GUI Programming:** tkinter-based desktop application (`ipl_gui.py`)
+### Sample Declaration Text
+> "I hereby declare that the project 'IPL 2025/2026 Statistics Analyzer' is my own original work prepared for the CBSE Class 12 Informatics Practices / Computer Science practical examination. The data used is compiled from public IPL [2025/2026] statistics, and the code has been developed using Python with pandas and matplotlib."
 
 ---
 
 ## 🔧 Project Extensions for Extra Marks
 
-Add any of these to impress the practical examiner:
+Both versions support extensions to impress the practical examiner:
 
 1. **Save charts as PNG images** — Already included (`plt.savefig()` before `plt.show()`)
-2. **Export tables to CSV/Excel** — Already included (menu option `e`)
+2. **Export tables to CSV/Excel** — Already included (menu option `e` in 2026)
 3. **Add input validation to the menu** — Already included
 4. **Build a tkinter GUI** — Already included — run `python ipl_gui.py`
-5. **Add a search bar** — Already included (menu option `s`)
+5. **Add a search bar** — Already included (menu option `s` in 2026)
 6. **Collect your own season data** — Replace the CSV files with updated statistics
 7. **Add more visualizations:** Head-to-head team comparison, player consistency charts
 8. **Add a SQLite database** — Store and query match data using SQL
@@ -220,6 +282,9 @@ A: Yes. Replace the CSV files with your own data, keeping the same column header
 **Q: How do I capture output for my project file?**
 A: Run `python ipl_analyzer.py`, take screenshots of the menu, summary, charts, and exported report, and paste them into your project document.
 
+**Q: What's the difference between 2025 and 2026 versions?**
+A: The 2026 version includes a new tkinter GUI with dialogs, real IPL 2026 statistics, auto-saving charts as PNG, CSV export functionality, and enhanced input validation. The 2025 version is the original CLI-based project.
+
 **Q: What if I get a "ModuleNotFoundError"?**
 A: Run `pip install pandas matplotlib seaborn numpy` to install missing libraries.
 
@@ -227,16 +292,31 @@ A: Run `pip install pandas matplotlib seaborn numpy` to install missing librarie
 
 ## 📂 Project Structure
 
+### IPL 2025 Statistics Analyzer
+```
+ipl-2025-stats-analyzer/
+├── ipl_analyzer.py              # Main CLI application
+├── example_usage.py             # Example usage script
+├── ipl_2025_batting_stats.csv   # Batting statistics
+├── ipl_2025_bowling_stats.csv   # Bowling statistics
+├── ipl_2025_fielding_stats.csv  # Fielding statistics
+├── ipl_2025_team_stats.csv      # Team statistics
+└── README.md                    # Project documentation
+```
+
+### IPL 2026 Statistics Analyzer
 ```
 ipl-2026-stats-analyzer/
-├── ipl_analyzer.py              # Main CLI application (Python, pandas, matplotlib)
+├── ipl_analyzer.py              # Main CLI application (17 methods)
 ├── ipl_gui.py                   # Tkinter GUI wrapper
 ├── example_usage.py             # Example usage script
-├── ipl_2026_batting_stats.csv   # Batting statistics (IPL 2026)
-├── ipl_2026_bowling_stats.csv   # Bowling statistics (IPL 2026)
-├── ipl_2026_fielding_stats.csv  # Fielding statistics (IPL 2026)
-├── ipl_2026_team_stats.csv      # Team statistics (IPL 2026)
-└── README.md                    # Project documentation
+├── ipl_2026_batting_stats.csv   # Batting statistics
+├── ipl_2026_bowling_stats.csv   # Bowling statistics
+├── ipl_2026_fielding_stats.csv  # Fielding statistics
+├── ipl_2026_team_stats.csv      # Team statistics
+├── ipl-2026-analyzer.md         # Design documentation
+├── setup-guide.md               # Installation & student guidance
+└── README.md                    # SEO-optimized project documentation
 ```
 
 ---
@@ -245,7 +325,7 @@ ipl-2026-stats-analyzer/
 
 - Official IPL statistics: iplt20.com
 - ESPNcricinfo, Cricbuzz, NDTV Sports
-- Wisden and BBC Sport — IPL 2026 season statistics
+- Wisden and BBC Sport — IPL 2025/2026 season statistics
 - Python official documentation: pandas, matplotlib, seaborn
 - CBSE Class 12 Informatics Practices (065) and Computer Science (083) curriculum
 
@@ -253,7 +333,7 @@ ipl-2026-stats-analyzer/
 
 <div align="center">
 
-**IPL 2026 Statistics Analyzer — Ready for Class 12 IP & CBSE CS Practical Projects**
+**IPL 2025 & 2026 Statistics Analyzers — Ready for Class 12 IP & CBSE CS Practical Projects**
 
 🏏 Built with Python • pandas • matplotlib • tkinter
 

@@ -4,6 +4,8 @@
 
 **Search Keywords:** IPL 2025 statistics analyzer, Class 12 IP project, CBSE practical, cricket data analysis, pandas project.
 
+**Also available:** IPL 2026 Statistics Analyzer — Upgraded version with real IPL 2026 statistics and new tkinter GUI features. [Read more](/IPL-2026-Statistics-Analyzer/README.md).
+
 ---
 
 ## 📁 Repository

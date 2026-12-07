@@ -6,7 +6,7 @@
 
 **Repository:** ipl-statistics-analyzer
 
-**Also available:** ipl-statistics-analyzer-2026 - Upgraded version with real IPL 2026 statistics and new tkinter GUI features.
+**Also available:** [ipl-statistics-analyzer-2026](/ipl-statistics-analyzer-2026/README.md) - Upgraded version with real IPL 2026 statistics and new tkinter GUI features.
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **Location:** `ipl-statistics-analyzer-2025/`
 - **Original Class 12 IP/CS project** with IPL 2025 data
-- **Also available:** `ipl-statistics-analyzer-2026` - Upgraded version with real IPL 2026 statistics and new tkinter GUI features
+- **Also available:** [ipl-statistics-analyzer-2026](/ipl-statistics-analyzer-2026/README.md) - Upgraded version with real IPL 2026 statistics and new tkinter GUI features
 
 ---
 
